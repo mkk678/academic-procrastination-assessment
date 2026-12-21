@@ -1,0 +1,5 @@
+{
+  "pages": ["pages/home/home", "pages/guide/guide", "pages/quiz/quiz", "pages/result/result"],
+  "window": {"navigationBarTitleText": "学业拖延感知测评", "navigationBarBackgroundColor": "#F5F7FB", "navigationBarTextStyle": "black", "backgroundColor": "#F5F7FB"},
+  "style": "v2"
+}
